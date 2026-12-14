@@ -4,6 +4,6 @@
 
 **Проекты:**
 - **[Kalmykia-places](https://github.com/n1gm0p/Kalmykia-places)** - курсовой сайт с каталогом интересных мест Калмыкии (фильтры, избранное, форма обратной связи).
-- **[peerpact.team](https://peerpact.team)** - личный сайт для учёбы.
+- **[peerpact.team](https://peerpact.team)** - личный сайт для учёбы с друзьями.
 
 **Базовые навыки:** HTML, CSS, SQL, Git, Chrome DevTools.
